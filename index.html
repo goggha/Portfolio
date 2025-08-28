@@ -1,0 +1,134 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-purple-700 text-white py-6 shadow-md">
+    <div class="max-w-4xl mx-auto text-center">
+      <h1 class="text-4xl font-bold">Welcome to My Portfolio</h1>
+      <p class="mt-2 text-lg">Showcasing my work and skills</p>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-4xl mx-auto p-6">
+    
+    <!-- Profile Section -->
+    <section class="bg-white p-6 rounded-2xl shadow-md text-center">
+      <img src="./profilepic.jpg" alt="Profile Picture" class="w-32 h-32 mx-auto rounded-full shadow-lg border-4 border-purple-500">
+      <h2 class="text-2xl font-bold mt-4">Nathaniel Galas</h2>
+
+    <p class="text-gray-600 mt-2">I am a fresh graduate of Bachelor of Science in Information Technology with an expertise in web development. I am hardworking and extremely dedicated, with a strong desire into learning and improving myself. With a positive mindset and a strong sense of responsibility, I am ready to take on challenges and contribute effectively in any professional environment.</p>
+
+      <!-- Contact Info -->
+      <div class="mt-4 space-y-1">
+        <p class="text-gray-800"><strong>Email:</strong> <a href="mailto:nathanielgalas9@gmail.com" class="text-purple-600 hover:underline">nathanielgalas9@gmail.com</a></p>
+        <p class="text-gray-800"><strong>Phone:</strong> 09282897150</p>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+<style>
+    .skill-hover:hover {
+        background-color: #a78bfa !important; 
+        color: #fff !important;
+        transition: background 0.2s, color 0.2s;
+    }
+</style>
+
+    <section class="bg-white p-6 rounded-2xl shadow-md mt-8">
+      <h3 class="text-xl font-semibold text-purple-700">Skills</h3>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">HTML</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">CSS</span>
+         <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">Java</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">JavaScript</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">React</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">Computer Hardware troubleshooting</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">Technical Support</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">Customer Service</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">Problem Solving</span>
+        <span class="px-4 py-2 bg-purple-100 text-purple-800 font-medium rounded-full skill-hover">Communication</span>
+      
+      </div>
+    </section>
+
+ <!-- Projects Section -->
+<section class="bg-white p-6 rounded-2xl shadow-md mt-8">
+  <h3 class="text-xl font-semibold text-purple-700">Projects</h3>
+  <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+    <!-- Mecharumi -->
+    <div class="p-4 border rounded-lg shadow hover:shadow-lg transition">
+      <h4 class="font-semibold">Completed: Mecharumi Trials in the San Rio World</h4>
+      <div class="relative w-full h-40 mb-3 carousel" data-carousel>
+        <div class="carousel-images h-full">
+          <img src="./mecharumi.png" alt="Mecharumi Trials Image 1" class="w-full h-40 object-cover rounded-md carousel-img block">
+          <img src="./mecharumi2.png" alt="Mecharumi Trials Image 2" class="w-full h-40 object-cover rounded-md carousel-img hidden">
+          <img src="./mecharumi3.png" alt="Mecharumi Trials Image 3" class="w-full h-40 object-cover rounded-md carousel-img hidden">
+        </div>
+        <!-- Carousel Buttons -->
+        <button type="button" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-purple-600 text-white rounded-full p-2 text-xs carousel-prev">&#8592;</button>
+        <button type="button" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-purple-600 text-white rounded-full p-2 text-xs carousel-next">&#8594;</button>
+      </div>
+      <p class="text-gray-600 text-sm mt-1">Mecharumi is a turn-based 2D RPG game.</p>
+    </div>
+
+    <!-- AralSenyas -->
+    <div class="p-4 border rounded-lg shadow hover:shadow-lg transition">
+      <h4 class="font-semibold">Ongoing: AralSenyas</h4>
+      <div class="relative w-full h-40 mb-3 carousel" data-carousel>
+        <div class="carousel-images h-full">
+          <img src="./AralSenyas.png" alt="AralSenyas Image 1" class="w-full h-40 object-cover rounded-md carousel-img block">
+          <img src="./AralSenyas2.png" alt="AralSenyas Image 2" class="w-full h-40 object-cover rounded-md carousel-img hidden">
+        </div>
+        <!-- Carousel Buttons -->
+        <button type="button" class="absolute left-2 top-1/2 transform -translate-y-1/2 bg-purple-600 text-white rounded-full p-2 text-xs carousel-prev">&#8592;</button>
+        <button type="button" class="absolute right-2 top-1/2 transform -translate-y-1/2 bg-purple-600 text-white rounded-full p-2 text-xs carousel-next">&#8594;</button>
+      </div>
+      <p class="text-gray-600 text-sm mt-1">AralSenyas is a gamified educational web app, designed for interactive sign language learning.</p>
+    </div>
+
+  </div>
+
+  <!-- Shared Carousel Script -->
+  <script>
+    document.querySelectorAll('[data-carousel]').forEach(carousel => {
+      const images = carousel.querySelectorAll('.carousel-img');
+      const prevBtn = carousel.querySelector('.carousel-prev');
+      const nextBtn = carousel.querySelector('.carousel-next');
+      let idx = 0;
+
+      function showImg(i) {
+        images.forEach((img, j) => img.classList.toggle('hidden', j !== i));
+      }
+
+      prevBtn.onclick = () => {
+        idx = (idx - 1 + images.length) % images.length;
+        showImg(idx);
+      };
+      nextBtn.onclick = () => {
+        idx = (idx + 1) % images.length;
+        showImg(idx);
+      };
+
+      showImg(idx);
+    });
+  </script>
+</section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-purple-700 text-white text-center py-4 mt-12">
+    <p>&copy; 2025 Nathaniel Galas. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
